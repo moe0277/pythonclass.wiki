@@ -22,4 +22,6 @@ Learning Python:
 1. Get python, eclipse + pydev, and github setup
 2. If you need help with above, please reach out to me – I am sure we can get you setup with someone in building to get you caught up. 
 
+BOOK: http://techbus.safaribooksonline.com/book/programming/python/9781783551712
+
 
