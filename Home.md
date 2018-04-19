@@ -11,11 +11,11 @@
 5. Pushing your code to git hub
 
 Learning Python:
-Chapter 1 - Guidelines on how to write good code
-Chapter 1 - The Python Culture
-Chapter 2 - Everything is an object
-Chapter 2 - Mutable or immutable? That is the question
-Chapter 2 - Numbers 
+* Chapter 1 - Guidelines on how to write good code
+* Chapter 1 - The Python Culture
+* Chapter 2 - Everything is an object
+* Chapter 2 - Mutable or immutable? That is the question
+* Chapter 2 - Numbers 
 
 
 ** 4/17/2018: **
