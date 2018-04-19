@@ -1,6 +1,6 @@
-Welcome to the pythonclass wiki!
+# Welcome to the pythonclass wiki!
 
-Class Notes:
+## Class Notes:
 
 ** 4/19/2018: **
 1.	Syntax – code blocks; indents; comments; 
