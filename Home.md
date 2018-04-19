@@ -1,4 +1,4 @@
-# Welcome to the pythonclass wiki!
+# Welcome to the pythonclass wiki
 
 ## Class Notes:
 
