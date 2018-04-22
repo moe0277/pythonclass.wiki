@@ -2,7 +2,30 @@
 
 ## Class Notes:
 
-** 4/19/2018: **
+**4/24/2018:**
+
+1. Code in github review: goal: have a python file hosted in your github repo - synced with eclipse
+2. Build on boolean and boolean operators: decision making; If-then-else
+3. Casting: string to int
+3. input function
+4. Psuedo-code
+5. Project: guess a number (non-looping)
+
+### Project: Guess a number
+
+#### Psuedo-Code
+Hard code a number in your code  
+Ask user to guess a number  
+Cast user input into an int  
+Check user's number against hard coded number  
+If too low, print a message saying so  
+If too high, print a message saying so  
+If correct, print a congratulations message  
+
+#### Learning Python:
+* Chapter 3 - Conditional programming
+
+**4/19/2018:**
 1. Being pythonic - import this 
 2. Variables: numbers, strings; assignment operator, id operator, immutability
 3. Types: int (+ - //-floored quotient /-true %-remainder * **), float, string, bool-int equivalency (and, not), None; Dynamic typing; **fractions; **decimals
@@ -10,7 +33,7 @@
 4. Syntax – comments; 
 5. Pushing your code to git hub
 
-Learning Python:
+#### Learning Python:
 * Chapter 1 - Guidelines on how to write good code
 * Chapter 1 - The Python Culture
 * Chapter 2 - Everything is an object
@@ -18,7 +41,7 @@ Learning Python:
 * Chapter 2 - Numbers 
 
 
-** 4/17/2018: **
+**4/17/2018:**
 1. Get python, eclipse + pydev, and github setup
 2. If you need help with above, please reach out to me – I am sure we can get you setup with someone in building to get you caught up. 
 
