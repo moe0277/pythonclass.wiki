@@ -14,7 +14,7 @@
 ### Project: Guess a number
 
 #### Psuedo-Code
-Hard code a number in your code  
+"Hard code" aka assign a number between 1-100 in your code  
 Ask user to guess a number  
 Cast user input into an int  
 Check user's number against hard coded number  
