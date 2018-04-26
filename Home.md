@@ -2,6 +2,27 @@
 
 ## Class Notes:
 
+**4/26/2018:**
+
+1. looping - while / break / continue / else
+2. importing existing code - random
+2. Project: guess a number (looping + random + track # of tries)
+
+### Project: Guess a number
+
+#### Psuedo-Code
+randomly select a number between 1-100
+Ask user to guess a number  
+Cast user input into an int  
+Check user's number against hard coded number  
+If too low, print a message saying so  
+If too high, print a message saying so  
+If correct, print a congratulations message, print number of tries, and end 
+else, ask user to try again
+
+#### Learning Python:
+* Chapter 3 - Looping
+
 **4/24/2018:**
 
 1. Code in github review: goal: have a python file hosted in your github repo - synced with eclipse
