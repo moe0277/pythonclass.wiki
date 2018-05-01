@@ -2,11 +2,25 @@
 
 ## Class Notes:
 
+**5/01/2018:**
+
+1. sequence types: strings, lists, tuples
+2. functions - an introduction
+3. import code from other files - libraries
+
+### Project: Roll the dice function
+
+### Learning Python
+* Chapter 2 - Immutable Sequences - Strings, Tuples 
+* Chapter 2 - Mutable Sequences - Lists
+* Chapter 4 - Functions
+
 **4/26/2018:**
 
 1. looping - while / break / continue / else
 2. importing existing code - random
-2. Project: guess a number (looping + random + track # of tries)
+3. string concatenation
+4. Project: guess a number (looping + random + track # of tries)
 
 ### Project: Guess a number
 
