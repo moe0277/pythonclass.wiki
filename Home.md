@@ -15,7 +15,7 @@
 * Chapter 2 - Mutable Sequences - Lists
 * Chapter 4 - Functions
 
---
+***
 
 **4/26/2018:**
 
@@ -38,6 +38,8 @@ else, ask user to try again
 
 #### Learning Python:
 * Chapter 3 - Looping
+
+***
 
 **4/24/2018:**
 
@@ -62,6 +64,8 @@ If correct, print a congratulations message
 #### Learning Python:
 * Chapter 3 - Conditional programming
 
+***
+
 **4/19/2018:**
 1. Being pythonic - import this 
 2. Variables: numbers, strings; assignment operator, id operator, immutability
@@ -77,6 +81,7 @@ If correct, print a congratulations message
 * Chapter 2 - Mutable or immutable? That is the question
 * Chapter 2 - Numbers 
 
+***
 
 **4/17/2018:**
 1. Get python, eclipse + pydev, and github setup
