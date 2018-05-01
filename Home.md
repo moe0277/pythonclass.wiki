@@ -15,6 +15,8 @@
 * Chapter 2 - Mutable Sequences - Lists
 * Chapter 4 - Functions
 
+--
+
 **4/26/2018:**
 
 1. looping - while / break / continue / else
