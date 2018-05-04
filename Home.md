@@ -5,7 +5,7 @@
 **5/03/2018:**
 
 1. reviewed topics to date
-2. discussed projects:
+2. discussed projects - select 1:
 * blackjack
   * use list to define deck
   * use random.shuffle to shuffle the deck
