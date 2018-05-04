@@ -14,7 +14,7 @@
   * extra credit: double down, split features
 
 * knights tour
-implement a brute force knights tour using python: `https://en.wikipedia.org/wiki/Knight%27s_tour`
+  * implement a brute force knights tour using python: `https://en.wikipedia.org/wiki/Knight%27s_tour`
 
 ***
 
