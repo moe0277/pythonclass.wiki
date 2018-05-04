@@ -8,10 +8,10 @@
 2. discussed projects:
 * blackjack
   * use list to define deck
-* use random.shuffle to shuffle the deck
-* use pop() to deal a card 
-* extra credit: betting / economy features 
-* extra credit: double down, split features
+  * use random.shuffle to shuffle the deck
+  * use pop() to deal a card 
+  * extra credit: betting / economy features 
+  * extra credit: double down, split features
 
 * knights tour
 implement a brute force knights tour using python: `https://en.wikipedia.org/wiki/Knight%27s_tour`
