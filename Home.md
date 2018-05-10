@@ -2,6 +2,24 @@
 
 ## Class Notes:
 
+**5/10/2018:**
+
+1. review functions
+2. introduce classes / object oriented programming
+
+### Learning Python
+* Chapter 6 - Object Oriented Programming
+
+
+**5/08/2018:**
+
+1. reviewed data types
+2. discussed dict type
+3. reviewed projects: blackjack & knights tour
+
+### Learning Python
+* Chapter 2 - Mapping Types - dictionaries
+
 **5/03/2018:**
 
 1. reviewed topics to date
